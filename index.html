@@ -1106,10 +1106,10 @@
                             <!-- Company / Organisation -->
                             <div>
                                 <label for="mem-company"
-                                    class="mb-1.5 block text-sm font-medium text-ibm-carbon">Company</label>
-                                <input id="mem-company" name="company" type="text" autocomplete="organization"
+                                    class="mb-1.5 block text-sm font-medium text-ibm-carbon">Company <span class="text-ibm-blue">*</span></label>
+                                <input id="mem-company" name="company" type="text" required autocomplete="organization"
                                     class="w-full border border-gray-300 bg-white px-4 py-3 text-sm text-ibm-carbon placeholder-gray-400 focus:border-ibm-blue focus:outline-none"
-                                    placeholder="Acme Ltd (leave blank if individual)" />
+                                    placeholder="Acme Ltd (enter n/a if individual)" />
                             </div>
 
                             <!-- Membership type -->
@@ -2014,9 +2014,10 @@
             const firstName = document.getElementById("mem-firstname").value.trim()
             const lastName = document.getElementById("mem-lastname").value.trim()
             const email = document.getElementById("mem-email").value.trim()
+            const company = document.getElementById("mem-company").value.trim()
             const memType = document.getElementById("mem-type").value
 
-            if (!firstName || !lastName || !email || !memType) {
+            if (!firstName || !lastName || !email || !company || !memType) {
                 memStatus.textContent = "Please fill in all required fields."
                 memStatus.className = "text-sm font-medium text-red-600"
                 memStatus.classList.remove("hidden")
