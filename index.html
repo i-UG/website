@@ -1071,6 +1071,7 @@
                     </header>
 
                     <form id="membership-form" action="https://formspree.io/f/mvkopbno" method="POST" novalidate>
+                        <input type="hidden" name="form_source" value="Membership Application" />
                         <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
 
                             <!-- First name -->
@@ -1208,6 +1209,7 @@
                     <!-- RIGHT mailing list sign-up form -->
                     <div class="lg:col-span-3">
                         <form id="ml-form" noValidate class="border border-gray-200 bg-white p-8 shadow-sm sm:p-10">
+                            <input type="hidden" name="form_source" value="Mailing List Sign-up" />
                             <div class="grid grid-cols-1 gap-6">
 
                                 <!-- Name + Email fields — side by side on small+ screens -->
@@ -1732,6 +1734,7 @@
                              custom JavaScript validation (below) runs instead -->
                         <form id="contact-form" noValidate
                             class="border border-gray-200 bg-white p-8 shadow-sm sm:p-10">
+                            <input type="hidden" name="form_source" value="Contact Form" />
                             <div class="grid grid-cols-1 gap-6">
 
                                 <!-- Name + Email fields — side by side on small+ screens -->
